@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trackloom"
+version = "0.0.1"
+description = "Exclusive block traversal for fictional railway schedules"
+requires-python = ">=3.11"
+dependencies = []
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+include = ["trackloom*"]

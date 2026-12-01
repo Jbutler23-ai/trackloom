@@ -1,0 +1,12 @@
+{
+  "blocks": [
+    {"name": "orchard", "duration": 5},
+    {"name": "quarry", "duration": 9},
+    {"name": "harbor", "duration": 4}
+  ],
+  "trains": [
+    {"name": "amber", "release": 0},
+    {"name": "birch", "release": 2},
+    {"name": "cedar", "release": 8}
+  ]
+}
